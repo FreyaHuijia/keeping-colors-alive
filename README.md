@@ -21,7 +21,7 @@ Open [localhost:8000](http://localhost:8000). The project uses plain JavaScript,
 
 ## How it works
 
-- **Image sampling** — `particles.js` samples the source artwork every five pixels with `getImageData()`, yielding 34,992 particles. Each particle retains its original position and RGB color. A 12 × 9 spatial grid groups particles for selection and limits the search area for erosion.
+- **Image sampling** — `particles.js` samples the source artwork every five pixels with `getImageData()`, yielding 30,672 particles. Each particle retains its original position and RGB color. A 12 × 8 spatial grid groups particles for selection and limits the search area for erosion.
 - **Erosion and rendering** — The `requestAnimationFrame` loop expands irregular patches and releases particles from the painting. Released particles drift and fall under gravity before becoming dust. An offscreen canvas caches the stationary artwork while the main canvas composites it with moving particles, dust, and selection overlays.
 - **Input and restoration** — `interaction.js` maps pointer coordinates from the scaled canvas into the artwork grid. Pointer capture keeps drag and hold gestures active when the pointer leaves the preview or button. Restoring particles ease back to their original positions and briefly resist further erosion.
 - **Page and layout** — `index.html` defines the canvases and controls, `style.css` handles the responsive layout and gallery view, and `assets/artwork.jpg` supplies the source image.

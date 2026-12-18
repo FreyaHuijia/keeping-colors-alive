@@ -1,5 +1,5 @@
 const c = document.querySelector("#art"), ctx = c.getContext("2d");
-const W = 1200, H = 1040, X = 60, Y = 16, AW = 1080, AH = 810, S = 5, C = 12, R = 9, CW = 90, CH = 90;
+const W = 1200, H = 942, X = 60, Y = 16, AW = 1080, AH = 712, S = 5, C = 12, R = 8, CW = AW / C, CH = AH / R;
 let particles = [], active = [], patches = [], dust = [], paused = false, speed = 0.1, last = 0, clock = 0;
 const releaseInterval = 0.03;
 let releaseCooldown = 0;
